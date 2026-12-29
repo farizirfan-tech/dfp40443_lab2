@@ -14,3 +14,13 @@ function getWorkshops(): array
         ['code' => 'BKL03', 'title' => 'Bootstrap Responsif', 'hours' => 4, 'fee' => 45.50], 
     ]; 
 }
+
+/** Kira jumlah yuran semua bengkel */
+function totalFee(array $workshops): float
+{
+    $total = 0;
+    foreach ($workshops as $w) {
+        $total += $w['fee'];
+    }
+    return $total;
+}
